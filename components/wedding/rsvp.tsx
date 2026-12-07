@@ -28,22 +28,29 @@ export function RSVP() {
     e.preventDefault();
 
     try {
-      const response = await fetch("/api/rsvp", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          ...formData,
-          mood: formData.mood.join(", "),
+      // Google Apps Script endpoint
+      const scriptUrl = "https://script.google.com/macros/s/AKfycbwmqaw4zj8LuR4BfPBNwsGOSJ4erSZbmeWr61xbiCTz4YibkEKIdkcN2x1Z4XhPrzgn/exec";
+
+      const payload = {
+        ...formData,
+        mood: formData.mood.join(", "),
+        timestamp: new Date().toLocaleString("en-IN", {
+          timeZone: "Asia/Kolkata",
+          day: "2-digit",
+          month: "2-digit",
+          year: "numeric",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false,
         }),
+      };
+
+      const response = await fetch(scriptUrl, {
+        method: "POST",
+        body: new URLSearchParams(payload as Record<string, string>),
+        mode: "no-cors",
       });
-
-      const data = await response.json();
-
-      if (!data.success) {
-        throw new Error("Failed");
-      }
 
       setIsSubmitted(true);
 
