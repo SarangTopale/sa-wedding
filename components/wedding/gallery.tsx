@@ -53,7 +53,7 @@ export function Gallery() {
             >
               <Image
                 src={`/gallery-${i}.jpg`}
-                alt={`Vaibhav & Sejal moment ${i}`}
+                alt={`Sarang & Apurva moment ${i}`}
                 fill
                 className="object-cover"
                 onError={(e) => {

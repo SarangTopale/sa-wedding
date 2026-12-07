@@ -135,7 +135,7 @@ export function Hero() {
               padding: "0.2rem 0",
             }}
           >
-            Vaibhav
+            Sarang
           </span>
           <p
             style={{
@@ -147,7 +147,7 @@ export function Hero() {
               marginTop: "0.5rem",
             }}
           >
-            Son of <strong>Mr. Abhay Shah & Mrs. Kiran Shah</strong>
+            Son of <strong>Mr. Atul Topale & Mrs. Nilima Topale</strong>
           </p>
           <p
             style={{
@@ -159,7 +159,7 @@ export function Hero() {
               marginTop: "0.2rem",
             }}
           >
-            (Grandson of Late Shri Shankar Lalji Shah & Late Smt. Suryakanta Shah)
+            (Grandson of Late Shri Bhauraoji Topale & Late Smt. Leelabai Topale)
           </p>
         </div>
 
@@ -191,7 +191,7 @@ export function Hero() {
               padding: "0.2rem 0",
             }}
           >
-            Sejal
+            Apurva
           </span>
           <p
             style={{
@@ -203,7 +203,7 @@ export function Hero() {
               marginTop: "0.5rem",
             }}
           >
-            Daughter of <strong>Mr. Jambu Kumar Jagawat & Mrs. Chanda Jagawat</strong>
+            Daughter of <strong>Mr. Anil Pahade & Mrs. Nalini Pahade</strong>
           </p>
           <p
             style={{
@@ -215,7 +215,7 @@ export function Hero() {
               marginTop: "0.2rem",
             }}
           >
-            (Granddaughter of Late Shri Surajmal ji Jagawat & Late Smt. Kachari devi Jagawat)
+            (Granddaughter of Late Shri Babarao Pahade & Late Smt. Manoramabai Pahade)
           </p>
         </div>
       </motion.div>

@@ -165,8 +165,8 @@ export function RSVP() {
                 </p>
                 <div className="flex flex-wrap gap-3">
                   {[
-                    { value: "vaibhav", label: "V", full: "Vaibhav" },
-                    { value: "sejal", label: "S", full: "Sejal" },
+                    { value: "sarang", label: "S", full: "Sarang" },
+                    { value: "apurva", label: "A", full: "Apurva" },
                     { value: "both", label: "B", full: "Both" },
                   ].map((option) => (
                     <button

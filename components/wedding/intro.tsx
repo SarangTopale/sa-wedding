@@ -75,12 +75,15 @@ export default function Intro({ onFinish }: { onFinish: () => void }) {
           <div className="relative w-[88vw] max-w-[420px] aspect-square flex items-center justify-center overflow-visible">
 
             <Image
-              src="/VS_Logo.png"
+              src="/SA_LOGO.png"
               alt="Wedding Logo"
-              fill
-              priority
-              className="object-contain scale-[2.2] translate-y-10 translate-x-3"
-            />
+              alt="Sarang and A wedding logo"
+width={500}
+height={500}
+priority
+className="w-full h-auto object-contain"
+/>
+             
 
           </div>
         </motion.div>
@@ -100,7 +103,7 @@ export default function Intro({ onFinish }: { onFinish: () => void }) {
               textAlign: "center",
             }}
           >
-            #VaibhavGotHisSejal
+            #SarVaMangalyaMangle
           </motion.div>
 
           {/* 💌 TEXT */}

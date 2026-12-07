@@ -28,11 +28,10 @@ const pinyonScript = Pinyon_Script({
 });
 
 export const metadata: Metadata = {
-  title: 'Vaibhav & Sejal Wedding Invite',
-  description: 'Join us in the wedding of VS',
+  title: 'Sarang & Apurva Wedding Invite',
+  description: 'Join us in the wedding of Sarang & Apurva',
   generator: 'v0.app',
 
-  // Browser + device icons
   icons: {
     icon: '/VS_Logo.png',
     apple: '/VS_Logo.png',
@@ -40,8 +39,8 @@ export const metadata: Metadata = {
 
   // Social media preview (WhatsApp, Telegram, LinkedIn, etc.)
   openGraph: {
-    title: 'Vaibhav & Sejal Wedding Invite',
-    description: 'Join us in the wedding of VS',
+    title: 'Sarang & Apurva Wedding Invite',
+    description: 'Join us in the wedding of Sarang & Apurva',
     images: [
       {
         url: '/VS_Logo.png',
@@ -55,8 +54,8 @@ export const metadata: Metadata = {
   // Twitter/X preview
   twitter: {
     card: 'summary_large_image',
-    title: 'Vaibhav & Sejal Wedding Invite',
-    description: 'Join us in the wedding of VS',
+    title: 'Sarang & Apurva Wedding Invite',
+    description: 'Join us in the wedding of Sarang & Apurva',
     images: ['/VS_Logo.png'],
   },
 }

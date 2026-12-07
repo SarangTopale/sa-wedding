@@ -19,12 +19,13 @@ export function Footer() {
 
         {/* 🔥 LOGO ADDED HERE (ONLY CHANGE) */}
         <div className="flex justify-center mb-6">
-          <div className="relative w-[200px] h-[200px]">
+          <div className="relative w-[320px] h-[320px]">
             <Image
-              src="/VS_Logo.png"
+              src="/Sa_logo 6.png"
               alt="Wedding Logo"
               fill
-              className="object-contain scale-[2.7] translate-x-4"
+              className="object-contain"
+              priority
             />
           </div>
         </div>
@@ -38,7 +39,7 @@ export function Footer() {
             lineHeight: 1.1,
           }}
         >
-          Vaibhav
+          Sarang
           <br />
           <span
             style={{
@@ -50,7 +51,7 @@ export function Footer() {
           >
             &
           </span>
-          Sejal
+          Apurva
         </span>
 
         {/* Divider */}
@@ -76,12 +77,12 @@ export function Footer() {
       >
         MADE WITH <span style={{ color: "#e74c3c" }}>&#9829;</span> BY{" "}
         <a
-          href="https://www.instagram.com/shahvaibhav348"
+          href="https://www.instagram.com/sarangtopale"
           target="_blank"
           rel="noopener noreferrer"
           style={{ color: "#E8C07A", textDecoration: "none" }}
         >
-          Vaibhav Shah
+          Sarang Topale
         </a>
       </motion.div>
     </footer>

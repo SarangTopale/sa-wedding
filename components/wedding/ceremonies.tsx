@@ -5,49 +5,49 @@ import { MapPin, Clock } from "lucide-react";
 
 const events = [
   {
-    date: "19th Nov, 2026",
-    time: "10 AM Onwards",
+    date: "31st Dec, 2026",
+    time: "6 PM Onwards",
+    name: "Mehendi Ceremony",
+    venue: "Home, Wardha",
+    mapsLink: "https://maps.app.goo.gl/HiKPwhDB18M3Dbnx9",
+    image: "/Mehendi.png",
+    imageAlt: "Mehendi ceremony with henna and flowers",
+  },
+  {
+    date: "1st Jan, 2027",
     name: "Haldi Carnival",
-    venue: "Kanha Shree Garden, Indore",
-    mapsQuery: "Kanha+Shree+Garden+Indore",
-    image: "https://i.ibb.co/4whj8XsC/Haldi.jpg",
+    time: "11 AM Onwards",
+    venue: "Pahade Celebration, Wardha",
+    mapsLink: "https://maps.app.goo.gl/8iF3uFcVAwrMEfd68",
+    image: "/Haldi.jpg",
     imageAlt: "Haldi ceremony with turmeric paste and flowers",
   },
   {
-    date: "19th Nov, 2026",
-    name: "Reception",
+    date: "1st Jan, 2027",
     time: "7 PM Onwards",
-    venue: "Kanha Shree Garden, Indore",
-    mapsQuery: "Kanha+Shree+Garden+Indore",
-    image: "https://i.ibb.co/dsmxWH67/Reception.jpg",
-    imageAlt: "Elegant wedding reception with lights and decor",
+    name: "Sangeet Night",
+    venue: "Pahade Celebration, Wardha",
+    mapsLink: "https://maps.app.goo.gl/8iF3uFcVAwrMEfd68",
+    image: "/Sangeet.jpg",
+    imageAlt: "Sangeet night with music and celebration",
   },
   {
-    date: "20th Nov, 2026",
-    time: "9 AM Onwards",
-    name: "Ganesh Puja & Mayra",
-    venue: "Home, Indore",
-    mapsQuery: "22.702944,75.826889",
-    image: "https://i.ibb.co/0Rm6rdXx/ganesh.jpg",
-    imageAlt: "Ganesh Puja with diyas and flowers",
-  },
-  {
-    date: "20th Nov, 2026",
-    time: "7 PM Onwards",
-    name: "Procession/ Binola",
-    venue: "Home, Indore",
-    mapsQuery: "22.702944,75.826889",
-    image: "https://i.ibb.co/rfNP0YNh/binola.jpg",
+    date: "2nd Jan, 2027",
+    time: "3 PM Onwards",
+    name: "Baarat",
+    venue: "Home, Wardha",
+    mapsLink: "https://maps.app.goo.gl/HiKPwhDB18M3Dbnx9",
+    image: "/Baarat.jpg",
     imageAlt: "Wedding procession with lights and celebration",
   },
   {
-    date: "21st Nov, 2026",
-    time: "9 AM Onwards",
-    name: "Ring Ceremony & Phere",
-    venue: "Motagaon, Rajasthan",
-    mapsQuery: "nakoda+collection+motagoan",
+    date: "2nd Jan, 2027",
+    time: "6 PM Onwards",
+    name: "Vows of Forever - The Varmala Ceremony",
+    venue: "Pahade Celebration, Wardha",
+    mapsLink: "https://maps.app.goo.gl/8iF3uFcVAwrMEfd68",
     image: "https://i.ibb.co/MdvwTCP/bf92b8341511b0a141eef0dd327db755.jpg",
-    imageAlt: "Ring ceremony with flowers and rituals",
+    imageAlt: "Varmala ceremony with flowers and rituals",
   },
 ];
 
@@ -124,7 +124,7 @@ export function Ceremonies() {
                       Venue: {event.venue}
                     </p>
                     <a
-                      href={`https://maps.google.com/?q=${event.mapsQuery}`}
+                      href={event.mapsLink}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 text-sm font-sans text-gold-dark hover:text-gold transition-colors"
@@ -136,11 +136,11 @@ export function Ceremonies() {
                 </div>
 
                 {/* Image Circle — replaces the icon circle */}
-                <div className="relative z-10 flex-shrink-0 w-20 h-20 rounded-full overflow-hidden border-4 border-gold shadow-xl">
+                <div className="relative z-10 flex-shrink-0 w-20 h-20 rounded-full overflow-hidden border-4 border-gold shadow-xl bg-white">
                   <img
                     src={event.image}
                     alt={event.imageAlt}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-center"
                   />
                   {/* Gold overlay ring */}
                   <div className="absolute inset-0 rounded-full ring-2 ring-gold/40 ring-inset" />

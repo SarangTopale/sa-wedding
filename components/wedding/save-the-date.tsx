@@ -201,7 +201,7 @@ export function SaveTheDate() {
   useEffect(() => {
     if (!allRevealed) return
 
-    const weddingDate = new Date("November 21, 2026 00:00:00").getTime()
+    const weddingDate = new Date("January 02, 2027 00:00:00").getTime()
 
     const updateTimer = () => {
       const now = Date.now()
@@ -244,9 +244,9 @@ export function SaveTheDate() {
       </motion.p>
 
       <motion.div initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, delay: 0.2 }} viewport={{ once: true }} className="flex justify-center items-center gap-4 w-full max-w-[440px] mx-auto mt-8">
-        <ScratchHeart label="DAY" value="21" onReveal={handleReveal} />
-        <ScratchHeart label="MONTH" value="Nov" onReveal={handleReveal} />
-        <ScratchHeart label="YEAR" value="2026" onReveal={handleReveal} />
+        <ScratchHeart label="DAY" value="02" onReveal={handleReveal} />
+        <ScratchHeart label="MONTH" value="Jan" onReveal={handleReveal} />
+        <ScratchHeart label="YEAR" value="2027" onReveal={handleReveal} />
       </motion.div>
 
       <AnimatePresence>
