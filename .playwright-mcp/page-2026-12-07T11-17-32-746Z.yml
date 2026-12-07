@@ -1,0 +1,124 @@
+- generic [ref=f5e2]:
+  - generic [ref=f5e3]:
+    - link "Skip to content" [ref=f5e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=f5e9]:
+      - heading "Navigation Menu" [level=2] [ref=f5e10]
+      - generic [ref=f5e11]:
+        - link "Homepage" [ref=f5e14] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f5e17]:
+          - navigation "Global" [ref=f5e18]:
+            - list [ref=f5e19]:
+              - listitem [ref=f5e20]:
+                - button "Products" [ref=f5e22] [cursor=pointer]
+              - listitem [ref=f5e25]:
+                - button "Developers" [ref=f5e27] [cursor=pointer]
+              - listitem [ref=f5e30]:
+                - button "Businesses" [ref=f5e32] [cursor=pointer]
+              - listitem [ref=f5e35]:
+                - button "Resources" [ref=f5e37] [cursor=pointer]
+              - listitem [ref=f5e40]:
+                - link "Pricing" [ref=f5e41] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+          - generic [ref=f5e42]:
+            - button "Search or jump to, type / to search" [ref=f5e44] [cursor=pointer]
+            - generic [ref=f5e50]:
+              - link "Sign in" [ref=f5e52] [cursor=pointer]:
+                - /url: /login?return_to=https%3A%2F%2Fgithub.com%2FSarangTopale%2Fsa-wedding%2Factions
+              - link "Sign up" [ref=f5e55] [cursor=pointer]:
+                - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Factions%2Findex&source=header-repo&source_repo=SarangTopale%2Fsa-wedding
+              - button "Appearance settings" [ref=f5e58] [cursor=pointer]
+  - main [ref=f5e65]:
+    - generic [ref=f5e70]:
+      - complementary "Actions" [ref=f5e71]:
+        - navigation "Workflows" [ref=f5e75]:
+          - link "All workflows" [ref=f5e78] [cursor=pointer]:
+            - /url: /SarangTopale/sa-wedding/actions
+          - generic [ref=f5e84]:
+            - heading "Workflows" [level=2] [ref=f5e86]
+            - link "pages-build-deployment" [ref=f5e96] [cursor=pointer]:
+              - /url: /SarangTopale/sa-wedding/actions/workflows/pages/pages-build-deployment
+        - generic [ref=f5e99]:
+          - navigation "Management" [ref=f5e101]:
+            - heading [level=2] [ref=f5e105]:
+              - button "Management" [ref=f5e106] [cursor=pointer]
+          - button "Collapse sidebar" [expanded] [ref=f5e115] [cursor=pointer]
+      - generic [ref=f5e118]:
+        - generic [ref=f5e122]:
+          - heading "All workflows" [level=1] [ref=f5e124]
+          - generic [ref=f5e125]: Showing runs from all workflows
+        - generic [ref=f5e129]:
+          - search "Filter workflow runs" [ref=f5e130]:
+            - form "Filter workflow runs" [ref=f5e131]:
+              - generic [ref=f5e134]:
+                - combobox "Filter workflow runs" [ref=f5e138]
+                - button "Search" [ref=f5e139] [cursor=pointer]
+          - region "Workflow runs" [ref=f5e142]:
+            - group "Workflow runs results" [ref=f5e143]:
+              - generic [ref=f5e145]:
+                - heading "Workflow runs" [level=2] [ref=f5e146]
+                - generic [ref=f5e147]:
+                  - heading "1 workflow run" [level=2] [ref=f5e148]
+                  - 'button "Auto-refresh: 30s" [ref=f5e149] [cursor=pointer]'
+                  - toolbar "Workflow run filters" [ref=f5e154]:
+                    - generic [ref=f5e155]:
+                      - button "Workflow" [ref=f5e156] [cursor=pointer]
+                      - button "Event" [ref=f5e159] [cursor=pointer]
+                      - button "Status" [ref=f5e162] [cursor=pointer]
+                      - button "Branch" [ref=f5e165] [cursor=pointer]
+                      - button "Actor" [ref=f5e168] [cursor=pointer]
+                    - button "More items" [ref=f5e171] [cursor=pointer]
+                - list "Workflow runs" [ref=f5e174]:
+                  - 'listitem "completed successfully: Run 1 of pages-build-deployment. pages build and deployment" [ref=f5e175]':
+                    - heading [level=3] [ref=f5e177]:
+                      - link "pages build and deployment" [ref=f5e178] [cursor=pointer]:
+                        - /url: https://github.com/SarangTopale/sa-wedding/actions/runs/47808373790
+                    - generic [ref=f5e180]: "completed successfully:"
+                    - generic [ref=f5e190]:
+                      - strong [ref=f5e191]: pages-build-deployment
+                      - generic [ref=f5e192]: "#1:"
+                      - generic [ref=f5e193]: by
+                      - link "SarangTopale" [ref=f5e194] [cursor=pointer]:
+                        - /url: /SarangTopale
+                    - generic [ref=f5e195]:
+                      - link "main" [ref=f5e197] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/refs/heads/main
+                      - generic [ref=f5e198]:
+                        - generic [ref=f5e199]: Dec 7, 2026
+                        - generic [ref=f5e203]: 43s
+  - contentinfo [ref=f5e207]:
+    - heading "Footer" [level=2] [ref=f5e208]
+    - generic [ref=f5e209]:
+      - generic [ref=f5e210]:
+        - link "GitHub Homepage" [ref=f5e211] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=f5e214]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=f5e215]:
+        - heading "Footer navigation" [level=3] [ref=f5e216]
+        - list "Footer navigation" [ref=f5e217]:
+          - listitem [ref=f5e218]:
+            - link "Terms" [ref=f5e219] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=f5e220]:
+            - link "Privacy" [ref=f5e221] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=f5e222]:
+            - link "Security" [ref=f5e223] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=f5e224]:
+            - link "Status" [ref=f5e225] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=f5e226]:
+            - link "Community" [ref=f5e227] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=f5e228]:
+            - link "Docs" [ref=f5e229] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=f5e230]:
+            - link "Contact" [ref=f5e231] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=f5e232]:
+            - button "Manage cookies" [ref=f5e234] [cursor=pointer]
+          - listitem [ref=f5e235]:
+            - button "Do not share my personal information" [ref=f5e237] [cursor=pointer]
