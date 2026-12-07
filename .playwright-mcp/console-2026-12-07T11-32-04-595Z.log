@@ -1,0 +1,52 @@
+[    2252ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/SA_LOGO.png:1
+[    2252ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/media/01e4147cff8141ee-s.p.10ked.7w885.g.woff2:1
+[    2252ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/media/35a317e37c2135a2-s.p.09ucq6r62przl.woff2:1
+[    2256ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/media/f48d461c03e0a8ec-s.p.13m1ppbimti50.woff2:1
+[    2256ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/media/db3f01ae0719bbb0-s.p.0r24lu27iy4~0.woff2:1
+[    2261ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0482bbyj2okiz.css:1
+[    2261ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0ve~2awu1euds.css:1
+[    2261ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Mehendi.png:1
+[    2291ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Sangeet.jpg:1
+[    2291ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Haldi.jpg:1
+[    2291ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Baarat.jpg:1
+[    2291ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Sa_logo%206.png:1
+[    2292ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/01ht.b9fb6e7q.js:1
+[    2292ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/turbopack-09yh1zqmnb2u4.js:1
+[    2292ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/wedding-music.mp3:1
+[    2292ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0r0fvpt0201d~.js:1
+[    2292ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0wkx0r0mz9ted.js:1
+[    2292ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0p3i~ngw87~3..js:1
+[    2292ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/07v.9mwhpv.a3.js:1
+[    2292ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/05qd7qnqjaah_.js:1
+[    2293ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0nfj9qrsrh5l8.js:1
+[   39808ms] [ERROR] Failed to load resource: the server responded with a status of 503 () @ https://i.ibb.co/MdvwTCP/bf92b8341511b0a141eef0dd327db755.jpg:1
+[   40122ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/VS_Logo.png:1
+[   43127ms] [WARNING] The resource https://sarangtopale.github.io/_next/static/media/35a317e37c2135a2-s.p.09ucq6r62przl.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://sarangtopale.github.io/sa-wedding/:1
+[   43127ms] [WARNING] The resource https://sarangtopale.github.io/_next/static/media/f48d461c03e0a8ec-s.p.13m1ppbimti50.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://sarangtopale.github.io/sa-wedding/:1
+[   43127ms] [WARNING] The resource https://sarangtopale.github.io/_next/static/media/db3f01ae0719bbb0-s.p.0r24lu27iy4~0.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://sarangtopale.github.io/sa-wedding/:1
+[   43127ms] [WARNING] The resource https://sarangtopale.github.io/_next/static/media/01e4147cff8141ee-s.p.10ked.7w885.g.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://sarangtopale.github.io/sa-wedding/:1
+[  139164ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Mehendi.png:1
+[  139164ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/SA_LOGO.png:1
+[  139165ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0482bbyj2okiz.css:1
+[  139165ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/media/f48d461c03e0a8ec-s.p.13m1ppbimti50.woff2:1
+[  139165ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/media/35a317e37c2135a2-s.p.09ucq6r62przl.woff2:1
+[  139168ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0ve~2awu1euds.css:1
+[  139173ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/media/db3f01ae0719bbb0-s.p.0r24lu27iy4~0.woff2:1
+[  139173ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Baarat.jpg:1
+[  139173ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Sangeet.jpg:1
+[  139173ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/media/01e4147cff8141ee-s.p.10ked.7w885.g.woff2:1
+[  139173ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Haldi.jpg:1
+[  139174ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/Sa_logo%206.png:1
+[  139175ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/turbopack-09yh1zqmnb2u4.js:1
+[  139180ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0r0fvpt0201d~.js:1
+[  139180ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/wedding-music.mp3:1
+[  139181ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/07v.9mwhpv.a3.js:1
+[  139181ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0p3i~ngw87~3..js:1
+[  139181ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0wkx0r0mz9ted.js:1
+[  139183ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/05qd7qnqjaah_.js:1
+[  139184ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/0nfj9qrsrh5l8.js:1
+[  139184ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sarangtopale.github.io/_next/static/chunks/01ht.b9fb6e7q.js:1
+[  165324ms] [WARNING] The resource https://sarangtopale.github.io/_next/static/media/35a317e37c2135a2-s.p.09ucq6r62przl.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://sarangtopale.github.io/sa-wedding/:1
+[  165324ms] [WARNING] The resource https://sarangtopale.github.io/_next/static/media/f48d461c03e0a8ec-s.p.13m1ppbimti50.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://sarangtopale.github.io/sa-wedding/:1
+[  165324ms] [WARNING] The resource https://sarangtopale.github.io/_next/static/media/db3f01ae0719bbb0-s.p.0r24lu27iy4~0.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://sarangtopale.github.io/sa-wedding/:1
+[  165324ms] [WARNING] The resource https://sarangtopale.github.io/_next/static/media/01e4147cff8141ee-s.p.10ked.7w885.g.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://sarangtopale.github.io/sa-wedding/:1

@@ -1,0 +1,564 @@
+- generic [ref=f12e2]:
+  - generic [ref=f12e3]:
+    - link "Skip to content" [ref=f12e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=f12e9]:
+      - heading "Navigation Menu" [level=2] [ref=f12e10]
+      - generic [ref=f12e11]:
+        - link "Homepage" [ref=f12e14] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f12e17]:
+          - navigation "Global" [ref=f12e18]:
+            - list [ref=f12e19]:
+              - listitem [ref=f12e20]:
+                - button "Products" [ref=f12e22] [cursor=pointer]
+              - listitem [ref=f12e25]:
+                - button "Developers" [ref=f12e27] [cursor=pointer]
+              - listitem [ref=f12e30]:
+                - button "Businesses" [ref=f12e32] [cursor=pointer]
+              - listitem [ref=f12e35]:
+                - button "Resources" [ref=f12e37] [cursor=pointer]
+              - listitem [ref=f12e40]:
+                - link "Pricing" [ref=f12e41] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+          - generic [ref=f12e42]:
+            - button "Search or jump to, type / to search" [ref=f12e44] [cursor=pointer]
+            - generic [ref=f12e50]:
+              - link "Sign in" [ref=f12e52] [cursor=pointer]:
+                - /url: /login?return_to=https%3A%2F%2Fgithub.com%2FSarangTopale%2Fsa-wedding
+              - link "Sign up" [ref=f12e55] [cursor=pointer]:
+                - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=SarangTopale%2Fsa-wedding
+              - button "Appearance settings" [ref=f12e58] [cursor=pointer]
+  - main [ref=f12e65]:
+    - generic "Global navigation menu" [ref=f12e68]:
+      - navigation "Breadcrumbs" [ref=f12e71]:
+        - list [ref=f12e72]:
+          - listitem [ref=f12e73]:
+            - link "SarangTopale" [ref=f12e74] [cursor=pointer]:
+              - /url: /SarangTopale
+          - listitem [ref=f12e76]:
+            - link "sa-wedding" [ref=f12e77] [cursor=pointer]:
+              - /url: /SarangTopale/sa-wedding
+      - heading "Repository navigation" [level=2] [ref=f12e80]
+      - navigation "Repository" [ref=f12e81]:
+        - list [ref=f12e82]:
+          - listitem [ref=f12e83]:
+            - link "Code" [ref=f12e84] [cursor=pointer]:
+              - /url: /SarangTopale/sa-wedding
+          - listitem [ref=f12e89]:
+            - link "Issues" [ref=f12e90] [cursor=pointer]:
+              - /url: /SarangTopale/sa-wedding/issues
+          - listitem [ref=f12e96]:
+            - link "Pull requests" [ref=f12e97] [cursor=pointer]:
+              - /url: /SarangTopale/sa-wedding/pulls
+          - listitem [ref=f12e102]:
+            - link "Actions" [ref=f12e103] [cursor=pointer]:
+              - /url: /SarangTopale/sa-wedding/actions
+          - listitem [ref=f12e108]:
+            - link "Projects" [ref=f12e109] [cursor=pointer]:
+              - /url: /SarangTopale/sa-wedding/projects
+          - listitem [ref=f12e114]:
+            - link "Security and quality" [ref=f12e115] [cursor=pointer]:
+              - /url: /SarangTopale/sa-wedding/security
+          - listitem [ref=f12e120]:
+            - link "Insights" [ref=f12e121] [cursor=pointer]:
+              - /url: /SarangTopale/sa-wedding/pulse
+    - generic [ref=f12e138]:
+      - generic [ref=f12e142]:
+        - generic [ref=f12e145]:
+          - img "SarangTopale" [ref=f12e146]
+          - generic "sa-wedding" [ref=f12e147]:
+            - strong [ref=f12e148]:
+              - link "sa-wedding" [ref=f12e149] [cursor=pointer]:
+                - /url: /SarangTopale/sa-wedding
+          - generic [ref=f12e150]: Public
+        - list [ref=f12e152]:
+          - listitem [ref=f12e153]:
+            - link "You must be signed in to change notification settings" [ref=f12e154] [cursor=pointer]:
+              - /url: /login?return_to=%2FSarangTopale%2Fsa-wedding
+              - generic [ref=f12e155]: Notifications
+          - listitem [ref=f12e157]:
+            - link "You must be signed in to fork a repository" [ref=f12e158] [cursor=pointer]:
+              - /url: /login?return_to=%2FSarangTopale%2Fsa-wedding
+              - generic [ref=f12e160]:
+                - text: Fork
+                - generic [aria-hidden] [ref=f12e161]: "0"
+                - generic [ref=f12e162]: (0)
+          - listitem [ref=f12e163]:
+            - link "Star (0)" [ref=f12e164] [cursor=pointer]:
+              - /url: /login?return_to=%2FSarangTopale%2Fsa-wedding
+              - generic [ref=f12e166]:
+                - text: Star
+                - generic [aria-hidden] [ref=f12e167]: "0"
+                - generic [ref=f12e168]: (0)
+      - generic [ref=f12e169]:
+        - generic [ref=f12e172]:
+          - generic [ref=f12e173]:
+            - generic [ref=f12e174]:
+              - button "main branch" [ref=f12e176] [cursor=pointer]:
+                - generic [ref=f12e177]: main
+              - generic [ref=f12e181]:
+                - link "Go to Branches page" [ref=f12e182] [cursor=pointer]:
+                  - /url: /SarangTopale/sa-wedding/branches
+                - link "Go to Tags page" [ref=f12e185] [cursor=pointer]:
+                  - /url: /SarangTopale/sa-wedding/tags
+            - generic [ref=f12e188]:
+              - combobox "Go to file" [ref=f12e196]
+              - button "Code" [ref=f12e197] [cursor=pointer]
+          - generic [ref=f12e200]:
+            - generic [ref=f12e201]:
+              - generic [ref=f12e203]:
+                - heading "Latest commit" [level=2] [ref=f12e204]
+                - generic [ref=f12e205]:
+                  - generic [ref=f12e206]:
+                    - generic [ref=f12e208]:
+                      - img "Sarang Topale" [ref=f12e209]
+                      - img "Sarang Topale" [ref=f12e210]
+                    - generic "Sarang Topale" [ref=f12e212]
+                    - generic [ref=f12e213]: and
+                    - generic "Sarang Topale" [ref=f12e215]
+                  - generic [ref=f12e216]:
+                    - link "Fix RSVP form to submit directly to Google Apps Script for GitHub Pages" [ref=f12e219] [cursor=pointer]:
+                      - /url: /SarangTopale/sa-wedding/commit/f034960a3ae3f3d84c4f10ef3f14d43ccb23382f
+                    - button "failure" [ref=f12e220] [cursor=pointer]
+                - generic [ref=f12e223]:
+                  - generic [ref=f12e225]:
+                    - link "Commit f034960" [ref=f12e226] [cursor=pointer]:
+                      - /url: /SarangTopale/sa-wedding/commit/f034960a3ae3f3d84c4f10ef3f14d43ccb23382f
+                      - text: f034960
+                    - text: ·
+                    - generic "Dec 7, 2026, 16:56 GMT+5:30" [ref=f12e227]: 1 minute ago
+                  - generic [ref=f12e228]:
+                    - heading "History" [level=2] [ref=f12e229]
+                    - link "6 Commits" [ref=f12e230] [cursor=pointer]:
+                      - /url: /SarangTopale/sa-wedding/commits/main/
+              - heading "Folders and files" [level=2] [ref=f12e233]
+              - table "Folders and files" [ref=f12e235]:
+                - rowgroup:
+                  - row "Name Last commit message Last commit date":
+                    - columnheader "Name"
+                    - columnheader "Last commit message"
+                    - columnheader "Last commit date"
+                - rowgroup [ref=f12e236]:
+                  - row [ref=f12e237]:
+                    - cell [ref=f12e238]:
+                      - link ".github/workflows, (Directory)" [ref=f12e245] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/.github/workflows
+                        - text: .github/workflows
+                    - cell [ref=f12e246]:
+                      - link "Add docs folder with built site and configure for GitHub Pages" [ref=f12e249] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/68584238ddcd30120b6b16eead28ead0ad138d13
+                    - cell "5 minutes ago" [ref=f12e250]
+                  - row [ref=f12e252]:
+                    - cell [ref=f12e253]:
+                      - link ".playwright-mcp, (Directory)" [ref=f12e260] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/.playwright-mcp
+                        - text: .playwright-mcp
+                    - cell [ref=f12e261]:
+                      - link "Fix RSVP form to submit directly to Google Apps Script for GitHub Pages" [ref=f12e264] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/f034960a3ae3f3d84c4f10ef3f14d43ccb23382f
+                    - cell "1 minute ago" [ref=f12e265]
+                  - row [ref=f12e267]:
+                    - cell [ref=f12e268]:
+                      - link "app, (Directory)" [ref=f12e275] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/app
+                        - text: app
+                    - cell [ref=f12e276]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e279] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e280]
+                  - row [ref=f12e282]:
+                    - cell [ref=f12e283]:
+                      - link "components, (Directory)" [ref=f12e290] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/components
+                        - text: components
+                    - cell [ref=f12e291]:
+                      - link "Fix RSVP form to submit directly to Google Apps Script for GitHub Pages" [ref=f12e294] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/f034960a3ae3f3d84c4f10ef3f14d43ccb23382f
+                    - cell "1 minute ago" [ref=f12e295]
+                  - row [ref=f12e297]:
+                    - cell [ref=f12e298]:
+                      - link "docs, (Directory)" [ref=f12e305] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/docs
+                        - text: docs
+                    - cell [ref=f12e306]:
+                      - link "Fix RSVP form to submit directly to Google Apps Script for GitHub Pages" [ref=f12e309] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/f034960a3ae3f3d84c4f10ef3f14d43ccb23382f
+                    - cell "1 minute ago" [ref=f12e310]
+                  - row [ref=f12e312]:
+                    - cell [ref=f12e313]:
+                      - link "hooks, (Directory)" [ref=f12e320] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/hooks
+                        - text: hooks
+                    - cell [ref=f12e321]:
+                      - link "Initial commit" [ref=f12e324] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/8298ae9f794a1f3d0cd0bf0492e143b373a1a8b9
+                    - cell "2 months ago" [ref=f12e325]
+                  - row [ref=f12e327]:
+                    - cell [ref=f12e328]:
+                      - link "lib, (Directory)" [ref=f12e335] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/lib
+                        - text: lib
+                    - cell [ref=f12e336]:
+                      - link "Initial commit" [ref=f12e339] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/8298ae9f794a1f3d0cd0bf0492e143b373a1a8b9
+                    - cell "2 months ago" [ref=f12e340]
+                  - row [ref=f12e342]:
+                    - cell [ref=f12e343]:
+                      - link "out, (Directory)" [ref=f12e350] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/out
+                        - text: out
+                    - cell [ref=f12e351]:
+                      - link "Fix RSVP form to submit directly to Google Apps Script for GitHub Pages" [ref=f12e354] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/f034960a3ae3f3d84c4f10ef3f14d43ccb23382f
+                    - cell "1 minute ago" [ref=f12e355]
+                  - row [ref=f12e357]:
+                    - cell [ref=f12e358]:
+                      - link "public, (Directory)" [ref=f12e365] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/public
+                        - text: public
+                    - cell [ref=f12e366]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e369] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e370]
+                  - row [ref=f12e372]:
+                    - cell [ref=f12e373]:
+                      - link "styles, (Directory)" [ref=f12e380] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/tree/main/styles
+                        - text: styles
+                    - cell [ref=f12e381]:
+                      - link "Initial commit" [ref=f12e384] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/8298ae9f794a1f3d0cd0bf0492e143b373a1a8b9
+                    - cell "2 months ago" [ref=f12e385]
+                  - row [ref=f12e387]:
+                    - cell [ref=f12e388]:
+                      - link ".env.local.example, (File)" [ref=f12e395] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/.env.local.example
+                        - text: .env.local.example
+                    - cell [ref=f12e396]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e399] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e400]
+                  - row [ref=f12e402]:
+                    - cell [ref=f12e403]:
+                      - link ".gitignore, (File)" [ref=f12e410] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/.gitignore
+                        - text: .gitignore
+                    - cell [ref=f12e411]:
+                      - link "Initial commit" [ref=f12e414] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/8298ae9f794a1f3d0cd0bf0492e143b373a1a8b9
+                    - cell "2 months ago" [ref=f12e415]
+                  - row [ref=f12e417]:
+                    - cell [ref=f12e418]:
+                      - link ".nojekyll, (File)" [ref=f12e425] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/.nojekyll
+                        - text: .nojekyll
+                    - cell [ref=f12e426]:
+                      - link "Add .nojekyll to serve static files" [ref=f12e429] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/40209881f263f74bc8115f4d190f05ccfc688db9
+                    - cell "10 minutes ago" [ref=f12e430]
+                  - row [ref=f12e432]:
+                    - cell [ref=f12e433]:
+                      - link "COMPLETE_CODE_BREAKDOWN.txt, (File)" [ref=f12e440] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/COMPLETE_CODE_BREAKDOWN.txt
+                        - text: COMPLETE_CODE_BREAKDOWN.txt
+                    - cell [ref=f12e441]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e444] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e445]
+                  - row [ref=f12e447]:
+                    - cell [ref=f12e448]:
+                      - link "README.md, (File)" [ref=f12e455] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/README.md
+                        - text: README.md
+                    - cell [ref=f12e456]:
+                      - link "Initial commit" [ref=f12e459] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/8298ae9f794a1f3d0cd0bf0492e143b373a1a8b9
+                    - cell "2 months ago" [ref=f12e460]
+                  - row [ref=f12e462]:
+                    - cell [ref=f12e463]:
+                      - link "SMS_SETUP.md, (File)" [ref=f12e470] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/SMS_SETUP.md
+                        - text: SMS_SETUP.md
+                    - cell [ref=f12e471]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e474] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e475]
+                  - row [ref=f12e477]:
+                    - cell [ref=f12e478]:
+                      - link "TWILIO_SETUP.md, (File)" [ref=f12e485] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/TWILIO_SETUP.md
+                        - text: TWILIO_SETUP.md
+                    - cell [ref=f12e486]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e489] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e490]
+                  - row [ref=f12e492]:
+                    - cell [ref=f12e493]:
+                      - link "WEDDING_INVITATION_COMPLETE.html, (File)" [ref=f12e500] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/WEDDING_INVITATION_COMPLETE.html
+                        - text: WEDDING_INVITATION_COMPLETE.html
+                    - cell [ref=f12e501]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e504] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e505]
+                  - row [ref=f12e507]:
+                    - cell [ref=f12e508]:
+                      - link "WEDDING_INVITATION_DETAILS.txt, (File)" [ref=f12e515] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/WEDDING_INVITATION_DETAILS.txt
+                        - text: WEDDING_INVITATION_DETAILS.txt
+                    - cell [ref=f12e516]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e519] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e520]
+                  - row [ref=f12e522]:
+                    - cell [ref=f12e523]:
+                      - link "WHATSAPP_SETUP_GUIDE.md, (File)" [ref=f12e530] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/WHATSAPP_SETUP_GUIDE.md
+                        - text: WHATSAPP_SETUP_GUIDE.md
+                    - cell [ref=f12e531]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e534] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e535]
+                  - row [ref=f12e537]:
+                    - cell [ref=f12e538]:
+                      - link "components.json, (File)" [ref=f12e545] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/components.json
+                        - text: components.json
+                    - cell [ref=f12e546]:
+                      - link "Initial commit" [ref=f12e549] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/8298ae9f794a1f3d0cd0bf0492e143b373a1a8b9
+                    - cell "2 months ago" [ref=f12e550]
+                  - row [ref=f12e552]:
+                    - cell [ref=f12e553]:
+                      - link "next-env.d.ts, (File)" [ref=f12e560] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/next-env.d.ts
+                        - text: next-env.d.ts
+                    - cell [ref=f12e561]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e564] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e565]
+                  - row [ref=f12e567]:
+                    - cell [ref=f12e568]:
+                      - link "next.config.mjs, (File)" [ref=f12e575] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/next.config.mjs
+                        - text: next.config.mjs
+                    - cell [ref=f12e576]:
+                      - link "Add docs folder with built site and configure for GitHub Pages" [ref=f12e579] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/68584238ddcd30120b6b16eead28ead0ad138d13
+                    - cell "5 minutes ago" [ref=f12e580]
+                  - row [ref=f12e582]:
+                    - cell [ref=f12e583]:
+                      - link "package.json, (File)" [ref=f12e590] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/package.json
+                        - text: package.json
+                    - cell [ref=f12e591]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e594] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e595]
+                  - row [ref=f12e597]:
+                    - cell [ref=f12e598]:
+                      - link "pnpm-lock.yaml, (File)" [ref=f12e605] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/pnpm-lock.yaml
+                        - text: pnpm-lock.yaml
+                    - cell [ref=f12e606]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e609] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e610]
+                  - row [ref=f12e612]:
+                    - cell [ref=f12e613]:
+                      - link "pnpm-workspace.yaml, (File)" [ref=f12e620] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/pnpm-workspace.yaml
+                        - text: pnpm-workspace.yaml
+                    - cell [ref=f12e621]:
+                      - link "Configure Next.js for static export and GitHub Pages deployment" [ref=f12e624] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/66c7137f0bc190fefe69fc362795305f0bdf7e6c
+                    - cell "13 minutes ago" [ref=f12e625]
+                  - row [ref=f12e627]:
+                    - cell [ref=f12e628]:
+                      - link "postcss.config.mjs, (File)" [ref=f12e635] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/postcss.config.mjs
+                        - text: postcss.config.mjs
+                    - cell [ref=f12e636]:
+                      - link "Initial commit" [ref=f12e639] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/8298ae9f794a1f3d0cd0bf0492e143b373a1a8b9
+                    - cell "2 months ago" [ref=f12e640]
+                  - row [ref=f12e642]:
+                    - cell [ref=f12e643]:
+                      - link "tsconfig.json, (File)" [ref=f12e650] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/blob/main/tsconfig.json
+                        - text: tsconfig.json
+                    - cell [ref=f12e651]:
+                      - link "Initial commit" [ref=f12e654] [cursor=pointer]:
+                        - /url: /SarangTopale/sa-wedding/commit/8298ae9f794a1f3d0cd0bf0492e143b373a1a8b9
+                    - cell "2 months ago" [ref=f12e655]
+            - generic [ref=f12e658]:
+              - generic [ref=f12e659]:
+                - heading "Repository files navigation" [level=2] [ref=f12e660]
+                - navigation "Repository files" [ref=f12e661]:
+                  - list [ref=f12e662]:
+                    - listitem [ref=f12e663]:
+                      - link "README" [ref=f12e664] [cursor=pointer]:
+                        - /url: "#"
+                - button "Outline" [ref=f12e666] [cursor=pointer]
+              - article [ref=f12e670]:
+                - generic [ref=f12e671]:
+                  - heading "vs-wedding" [level=1] [ref=f12e672]
+                  - 'link "Permalink: vs-wedding" [ref=f12e673] [cursor=pointer]':
+                    - /url: "#vs-wedding"
+                - paragraph [ref=f12e676]:
+                  - text: This is a
+                  - link "Next.js" [ref=f12e677] [cursor=pointer]:
+                    - /url: https://nextjs.org
+                  - text: project bootstrapped with
+                  - link "v0" [ref=f12e678] [cursor=pointer]:
+                    - /url: https://v0.app
+                  - text: .
+                - generic [ref=f12e679]:
+                  - heading "Built with v0" [level=2] [ref=f12e680]
+                  - 'link "Permalink: Built with v0" [ref=f12e681] [cursor=pointer]':
+                    - /url: "#built-with-v0"
+                - paragraph [ref=f12e684]:
+                  - text: This repository is linked to a
+                  - link "v0" [ref=f12e685] [cursor=pointer]:
+                    - /url: https://v0.app
+                  - text: project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to
+                  - code [ref=f12e686]: main
+                  - text: will automatically deploy.
+                - paragraph [ref=f12e687]:
+                  - link "Continue working on v0 →" [ref=f12e688] [cursor=pointer]:
+                    - /url: https://v0.app/chat/projects/prj_7FX0feUf0d4N7FaZc4Dop71me0sh
+                - generic [ref=f12e689]:
+                  - heading "Getting Started" [level=2] [ref=f12e690]
+                  - 'link "Permalink: Getting Started" [ref=f12e691] [cursor=pointer]':
+                    - /url: "#getting-started"
+                - paragraph [ref=f12e694]: "First, run the development server:"
+                - generic [ref=f12e695]:
+                  - generic [ref=f12e696]:
+                    - text: npm run dev
+                    - generic [ref=f12e697]: "# or"
+                    - text: yarn dev
+                    - generic [ref=f12e698]: "# or"
+                    - text: pnpm dev
+                  - button "Copy code to clipboard" [ref=f12e700] [cursor=pointer]
+                - paragraph [ref=f12e704]:
+                  - text: Open
+                  - link "http://localhost:3000" [ref=f12e705] [cursor=pointer]:
+                    - /url: http://localhost:3000
+                  - text: with your browser to see the result.
+                - paragraph [ref=f12e706]:
+                  - text: You can start editing the page by modifying
+                  - code [ref=f12e707]: app/page.tsx
+                  - text: . The page auto-updates as you edit the file.
+                - generic [ref=f12e708]:
+                  - heading "Learn More" [level=2] [ref=f12e709]
+                  - 'link "Permalink: Learn More" [ref=f12e710] [cursor=pointer]':
+                    - /url: "#learn-more"
+                - paragraph [ref=f12e713]: "To learn more, take a look at the following resources:"
+                - list [ref=f12e714]:
+                  - listitem [ref=f12e715]:
+                    - link "Next.js Documentation" [ref=f12e716] [cursor=pointer]:
+                      - /url: https://nextjs.org/docs
+                    - text: "- learn about Next.js features and API."
+                  - listitem [ref=f12e717]:
+                    - link "Learn Next.js" [ref=f12e718] [cursor=pointer]:
+                      - /url: https://nextjs.org/learn
+                    - text: "- an interactive Next.js tutorial."
+                  - listitem [ref=f12e719]:
+                    - link "v0 Documentation" [ref=f12e720] [cursor=pointer]:
+                      - /url: https://v0.app/docs
+                    - text: "- learn about v0 and how to use it."
+                - paragraph [ref=f12e721]:
+                  - link [ref=f12e722] [cursor=pointer]:
+                    - /url: https://v0.app/chat/api/kiro/clone/vaibhavshah1234/vs-wedding
+        - generic [ref=f12e726]:
+          - generic [ref=f12e727]:
+            - heading "About" [level=2] [ref=f12e728]
+            - paragraph [ref=f12e729]: Wedding website project
+            - heading "Resources" [level=3] [ref=f12e730]
+            - link "Readme" [ref=f12e732] [cursor=pointer]:
+              - /url: "#readme-ov-file"
+            - generic [ref=f12e735]:
+              - link "Activity" [ref=f12e738] [cursor=pointer]:
+                - /url: /SarangTopale/sa-wedding/activity
+              - generic [ref=f12e741]:
+                - heading "Stars" [level=3] [ref=f12e742]
+                - generic [ref=f12e744]:
+                  - strong [ref=f12e747]: "0"
+                  - text: stars
+                - heading "Watchers" [level=3] [ref=f12e748]
+                - generic [ref=f12e750]:
+                  - strong [ref=f12e753]: "0"
+                  - text: watching
+                - heading "Forks" [level=3] [ref=f12e754]
+                - link [ref=f12e756] [cursor=pointer]:
+                  - /url: /SarangTopale/sa-wedding/forks
+                  - strong [ref=f12e760]: "0"
+                  - text: forks
+            - link "Report repository" [ref=f12e762] [cursor=pointer]:
+              - /url: /contact/report-content?content_url=https%3A%2F%2Fgithub.com%2FSarangTopale%2Fsa-wedding&report=SarangTopale+%28user%29
+          - generic [ref=f12e763]:
+            - heading [level=2] [ref=f12e764]:
+              - link "Releases" [ref=f12e766] [cursor=pointer]:
+                - /url: /SarangTopale/sa-wedding/releases
+            - generic [ref=f12e767]: No releases published
+          - generic [ref=f12e768]:
+            - heading "Contributors" [level=2] [ref=f12e769]
+            - generic [ref=f12e770]: No contributors
+          - generic [ref=f12e771]:
+            - heading "Languages" [level=2] [ref=f12e772]
+            - generic [ref=f12e774]:
+              - 'progressbar "TypeScript: 95.8%" [ref=f12e775]'
+              - 'progressbar "CSS: 4.1%" [ref=f12e776]'
+              - 'progressbar "JavaScript: 0.1%" [ref=f12e777]'
+            - list [ref=f12e778]:
+              - listitem [ref=f12e779]:
+                - link "TypeScript 95.8%" [ref=f12e780] [cursor=pointer]:
+                  - /url: /SarangTopale/sa-wedding/search?l=typescript
+                  - generic [ref=f12e782]: TypeScript
+                  - generic [ref=f12e783]: 95.8%
+              - listitem [ref=f12e784]:
+                - link "CSS 4.1%" [ref=f12e785] [cursor=pointer]:
+                  - /url: /SarangTopale/sa-wedding/search?l=css
+                  - generic [ref=f12e787]: CSS
+                  - generic [ref=f12e788]: 4.1%
+              - listitem [ref=f12e789]:
+                - link "JavaScript 0.1%" [ref=f12e790] [cursor=pointer]:
+                  - /url: /SarangTopale/sa-wedding/search?l=javascript
+                  - generic [ref=f12e792]: JavaScript
+                  - generic [ref=f12e793]: 0.1%
+  - contentinfo [ref=f12e795]:
+    - heading "Footer" [level=2] [ref=f12e796]
+    - generic [ref=f12e797]:
+      - generic [ref=f12e798]:
+        - link "GitHub Homepage" [ref=f12e799] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=f12e802]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=f12e803]:
+        - heading "Footer navigation" [level=3] [ref=f12e804]
+        - list "Footer navigation" [ref=f12e805]:
+          - listitem [ref=f12e806]:
+            - link "Terms" [ref=f12e807] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=f12e808]:
+            - link "Privacy" [ref=f12e809] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=f12e810]:
+            - link "Security" [ref=f12e811] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=f12e812]:
+            - link "Status" [ref=f12e813] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=f12e814]:
+            - link "Community" [ref=f12e815] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=f12e816]:
+            - link "Docs" [ref=f12e817] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=f12e818]:
+            - link "Contact" [ref=f12e819] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=f12e820]:
+            - button "Manage cookies" [ref=f12e822] [cursor=pointer]
+          - listitem [ref=f12e823]:
+            - button "Do not share my personal information" [ref=f12e825] [cursor=pointer]
